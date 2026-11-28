@@ -20,6 +20,12 @@ Requires CMake 3.20+ and a C++20 compiler, if you don't want to build outside ch
 sudo ./build/l4d2_bhop            # hold Space
 sudo ./build/l4d2_bhop --key 276  # hold mouse side button
 ```
+or if you downloaded the package from the Releases tab then
+
+```bash
+sudo ./l4d2_bhop            # hold Space
+sudo ./l4d2_bhop --key 276  # hold mouse side button
+```
 
 `--key` takes a Linux evdev key code (use `evtest` to find one). Root, or `CAP_SYS_PTRACE` plus the `input` group, is required.
 
