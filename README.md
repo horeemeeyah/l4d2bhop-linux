@@ -3,6 +3,7 @@
 External auto-bunnyhop for **Left 4 Dead 2 on Linux**. Hold a key and you jump again on every landing.
 
 It reads the local player's `m_fFlags` from `client.so` and drives the `in_jump` button state from outside the game process. Works on X11 and Wayland.
+**Because it reads the users client.so this CAN in some cases get you VAC banned, please use this with caution as I'm not at fault if you get banned, read more at the bottom.**
 
 ## Build
 
