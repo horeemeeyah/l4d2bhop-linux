@@ -12,7 +12,7 @@ cmake -S . -B build
 cmake --build build
 ```
 
-Requires CMake 3.20+ and a C++20 compiler.
+Requires CMake 3.20+ and a C++20 compiler, if you don't want to build outside check the Actions tab.
 
 ## Usage
 
