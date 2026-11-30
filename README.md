@@ -49,3 +49,6 @@ On any other build the tool refuses to attach. After a game update, re-derive th
 
 - Launch L4D2 with `-insecure` to keep VAC off. Using this on VAC-secured servers can get your account banned.
 - Ladders aren't special-cased yet (`m_MoveType` unresolved).
+
+## UnKnoWnCheaTs Forum
+- [https://www.unknowncheats.me/forum/other-fps-games/784637-left-4-dead-2-bhop-linux-script.html](url)
