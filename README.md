@@ -51,4 +51,4 @@ On any other build the tool refuses to attach. After a game update, re-derive th
 - Ladders aren't special-cased yet (`m_MoveType` unresolved).
 
 ## UnKnoWnCheaTs Forum
-- [https://www.unknowncheats.me/forum/other-fps-games/784637-left-4-dead-2-bhop-linux-script.html](url)
+- [https://www.unknowncheats.me/forum/other-fps-games/784637-left-4-dead-2-bhop-linux-script.html](https://www.unknowncheats.me/forum/other-fps-games/784637-left-4-dead-2-bhop-linux-script.html)
